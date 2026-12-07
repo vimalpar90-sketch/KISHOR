@@ -1,0 +1,6 @@
+{
+  "name": "KB VIJAIN ACADEMY",
+  "description": "Online school portal for KB VIJAIN ACADEMY with Student, Teacher, and Administrator dashboards, classes, subjects, study materials, quizzes, assignments, and announcements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
